@@ -98,3 +98,7 @@ PIM/
 6. Use Team users (administrator only) to create staff accounts. Public self-registration is intentionally disabled.
 
 Expiry alerts and inventory value are derived from the batch data entered by the user. Verify all quantities, prices, and expiry dates against the actual packaging and records.
+
+## Project and interview walkthrough
+
+For a simple explanation of the inventory workflow, backend responsibilities, security boundary, test status and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
